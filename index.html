@@ -1,49 +1,283 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Grúas Express: auxilio vial, recojo y remolque de vehículos en Cusco.">
-  <title>Grúas Express | Inicio</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Grúas Express: auxilio vial, recojo y remolque de vehículos en Cusco."
+    >
+
+    <title>Grúas Express | Inicio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+
 </head>
+
 <body>
-<header class="encabezado" id="inicio">
-  <div class="contenedor encabezado-contenido">
-    <a class="marca" href="index.html" aria-label="Grúas Express, ir al inicio">GRÚAS <span>EXPRESS</span></a>
-    <p>Servicio de auxilio y transporte vehicular</p>
-  </div>
-</header>
-<nav class="navegacion" aria-label="Navegación principal">
-  <ul class="contenedor menu">
-    <li><a id="navInicio" href="index.html" aria-current="page">Inicio</a></li>
-    <li><a id="navNosotros" href="nosotros.html">Nosotros</a></li>
-    <li><a id="navServicios" href="servicios.html">Servicios</a></li>
-    <li><a id="navGaleria" href="galeria.html">Galería</a></li>
-    <li><a id="navContacto" href="contacto.html">Contacto</a></li>
-  </ul>
-</nav>
-<main class="contenedor">
-  <section class="hero">
-    <div class="hero-texto">
-      <p class="etiqueta">ATENCIÓN VEHICULAR</p>
-      <h1>¿Necesitas ayuda en el camino?</h1>
-      <p>Brindamos servicios de auxilio, recojo y remolque de vehículos con atención responsable y segura.</p>
-      <a class="boton boton-principal" id="btnHeroSolicitar" href="contacto.html">Solicitar servicio</a>
-    </div>
-    <img src="imagenes/portada.jpg" alt="Unidad de asistencia y transporte vehicular" fetchpriority="high">
-  </section>
-  <section class="seccion">
-    <div class="titulo-seccion"><p class="etiqueta">LO QUE HACEMOS</p><h2>Nuestros servicios</h2></div>
-    <div class="rejilla tarjetas">
-      <article class="tarjeta"><img src="imagenes/auxilio.jpg" alt="Servicio de auxilio vial" loading="lazy"><div class="tarjeta-contenido"><h3>Auxilio vial</h3><p>Asistencia para vehículos que presentan inconvenientes durante el viaje.</p><a class="boton boton-secundario" id="btnInicioAuxilio" href="servicios.html#servicioAuxilio">Ver servicio</a></div></article>
-      <article class="tarjeta"><img src="imagenes/recojo.jpg" alt="Recojo y traslado de vehículos" loading="lazy"><div class="tarjeta-contenido"><h3>Recojo</h3><p>Traslado de vehículos desde el lugar indicado hasta su destino.</p><a class="boton boton-secundario" id="btnInicioRecojo" href="servicios.html#servicioRecojo">Ver servicio</a></div></article>
-      <article class="tarjeta"><img src="imagenes/remolque.jpg" alt="Camión grúa realizando un remolque" loading="lazy"><div class="tarjeta-contenido"><h3>Remolque</h3><p>Transporte de vehículos averiados mediante unidades adecuadas.</p><a class="boton boton-secundario" id="btnInicioRemolque" href="servicios.html#servicioRemolque">Ver servicio</a></div></article>
-    </div>
-  </section>
-  <section class="llamada-accion"><div><h2>Estamos preparados para ayudarte</h2><p>Cuéntanos qué necesitas y revisaremos tu solicitud.</p></div><a class="boton boton-principal" id="btnInicioContacto" href="contacto.html">Ir a contacto</a></section>
-</main>
-<footer class="pie"><p>&copy; 2026 Grúas Express. Todos los derechos reservados.</p></footer>
+
+    <header class="encabezado" id="inicio">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a
+                class="marca"
+                href="index.html"
+                aria-label="Grúas Express, ir al inicio"
+            >
+                GRÚAS <span>EXPRESS</span>
+            </a>
+
+            <p>
+                Servicio de auxilio y transporte vehicular
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <nav class="navegacion" aria-label="Navegación principal">
+
+        <ul class="contenedor menu">
+
+            <li>
+                <a
+                    id="navInicio"
+                    href="index.html"
+                    aria-current="page"
+                >
+                    Inicio
+                </a>
+            </li>
+
+            <li>
+                <a id="navNosotros" href="nosotros.html">
+                    Nosotros
+                </a>
+            </li>
+
+            <li>
+                <a id="navServicios" href="servicios.html">
+                    Servicios
+                </a>
+            </li>
+
+            <li>
+                <a id="navGaleria" href="galeria.html">
+                    Galería
+                </a>
+            </li>
+
+            <li>
+                <a id="navContacto" href="contacto.html">
+                    Contacto
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <main class="contenedor">
+
+        <section class="hero">
+
+            <div class="hero-texto">
+
+                <p class="etiqueta">
+                    ATENCIÓN VEHICULAR
+                </p>
+
+                <h1>
+                    ¿Necesitas ayuda en el camino?
+                </h1>
+
+                <p>
+                    Brindamos servicios de auxilio, recojo y remolque
+                    de vehículos con atención responsable y segura.
+                </p>
+
+                <a
+                    class="boton boton-principal"
+                    id="btnHeroSolicitar"
+                    href="contacto.html"
+                >
+                    Solicitar servicio
+                </a>
+
+            </div>
+
+            <img
+                src="imagenes/portada.jpg"
+                alt="Unidad de asistencia y transporte vehicular"
+                fetchpriority="high"
+            >
+
+        </section>
+
+
+        <section class="seccion">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">
+                    LO QUE HACEMOS
+                </p>
+
+                <h2>
+                    Nuestros servicios
+                </h2>
+
+            </div>
+
+
+            <div class="rejilla tarjetas">
+
+
+                <article class="tarjeta">
+
+                    <img
+                        src="imagenes/auxilio.jpg"
+                        alt="Servicio de auxilio vial"
+                        loading="lazy"
+                    >
+
+                    <div class="tarjeta-contenido">
+
+                        <h3>
+                            Auxilio vial
+                        </h3>
+
+                        <p>
+                            Asistencia para vehículos que presentan
+                            inconvenientes durante el viaje.
+                        </p>
+
+                        <a
+                            class="boton boton-secundario"
+                            id="btnInicioAuxilio"
+                            href="servicios.html#servicioAuxilio"
+                        >
+                            Ver servicio
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta">
+
+                    <img
+                        src="imagenes/recojo.jpg"
+                        alt="Recojo y traslado de vehículos"
+                        loading="lazy"
+                    >
+
+                    <div class="tarjeta-contenido">
+
+                        <h3>
+                            Recojo
+                        </h3>
+
+                        <p>
+                            Traslado de vehículos desde el lugar indicado
+                            hasta su destino.
+                        </p>
+
+                        <a
+                            class="boton boton-secundario"
+                            id="btnInicioRecojo"
+                            href="servicios.html#servicioRecojo"
+                        >
+                            Ver servicio
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta">
+
+                    <img
+                        src="imagenes/remolque.jpg"
+                        alt="Camión grúa realizando un remolque"
+                        loading="lazy"
+                    >
+
+                    <div class="tarjeta-contenido">
+
+                        <h3>
+                            Remolque
+                        </h3>
+
+                        <p>
+                            Transporte de vehículos averiados mediante
+                            unidades adecuadas.
+                        </p>
+
+                        <a
+                            class="boton boton-secundario"
+                            id="btnInicioRemolque"
+                            href="servicios.html#servicioRemolque"
+                        >
+                            Ver servicio
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <section class="llamada-accion">
+
+            <div>
+
+                <h2>
+                    Estamos preparados para ayudarte
+                </h2>
+
+                <p>
+                    Cuéntanos qué necesitas y revisaremos tu solicitud.
+                </p>
+
+            </div>
+
+            <a
+                class="boton boton-principal"
+                id="btnInicioContacto"
+                href="contacto.html"
+            >
+                Ir a contacto
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer class="pie">
+
+        <p>
+            &copy; 2026 Grúas Express.
+            Todos los derechos reservados.
+        </p>
+
+    </footer>
+
 </body>
+
 </html>
