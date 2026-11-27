@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Contacta con Grúas Express y registra una solicitud de servicio vehicular."><title>Grúas Express | Contacto</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header class="encabezado"><div class="contenedor encabezado-contenido"><a class="marca" href="index.html">GRÚAS <span>EXPRESS</span></a><p>Estamos para ayudarte</p></div></header>
+<nav class="navegacion" aria-label="Navegación principal"><ul class="contenedor menu"><li><a id="navInicio" href="index.html">Inicio</a></li><li><a id="navNosotros" href="nosotros.html">Nosotros</a></li><li><a id="navServicios" href="servicios.html">Servicios</a></li><li><a id="navGaleria" href="galeria.html">Galería</a></li><li><a id="navContacto" href="contacto.html" aria-current="page">Contacto</a></li></ul></nav>
+<main class="contenedor"><section class="pagina-cabecera"><p class="etiqueta">CONTÁCTANOS</p><h1>Cuéntanos qué necesitas</h1><p>Completa los datos del formulario para realizar una demostración de registro.</p></section>
+<div class="contacto-layout"><section class="formulario-panel"><h2 id="tituloFormulario">Formulario de solicitud</h2>
+<form id="formSolicitud" novalidate>
+<div class="campo"><label for="campoNombre">Nombre completo <span aria-hidden="true">*</span></label><input type="text" id="campoNombre" name="nombre" placeholder="Ej. Juan Pérez" autocomplete="name" required></div>
+<div class="campo"><label for="campoTelefono">Teléfono <span aria-hidden="true">*</span></label><input type="tel" id="campoTelefono" name="telefono" placeholder="Ej. 987654321" autocomplete="tel" inputmode="tel" required></div>
+<div class="campo"><label for="campoCorreo">Correo electrónico</label><input type="email" id="campoCorreo" name="correo" placeholder="correo@ejemplo.com" autocomplete="email"></div>
+<div class="campo"><label for="selectServicio">Tipo de servicio <span aria-hidden="true">*</span></label><select id="selectServicio" name="tipoServicio" required><option value="">Selecciona un servicio</option><option value="auxilio">Auxilio vial</option><option value="recojo">Recojo de vehículos</option><option value="remolque">Remolque</option></select></div>
+<div class="campo"><label for="campoUbicacion">Ubicación</label><input type="text" id="campoUbicacion" name="ubicacion" placeholder="Distrito, referencia o dirección"></div>
+<fieldset class="campo grupo-opciones"><legend>Tipo de vehículo</legend><label><input type="radio" name="vehiculo" value="Auto"> Auto</label><label><input type="radio" name="vehiculo" value="Camioneta"> Camioneta</label><label><input type="radio" name="vehiculo" value="Moto"> Moto</label></fieldset>
+<div class="campo"><label for="campoMensaje">Mensaje adicional</label><textarea id="campoMensaje" name="mensaje" rows="4" placeholder="Describe brevemente lo que ocurrió..."></textarea></div>
+<p class="nota-formulario">* Campos obligatorios. Esta versión es una demostración académica: valida y muestra los datos, pero no los envía a un servidor.</p>
+<div class="acciones-formulario"><button type="submit" class="boton boton-principal" id="btnEnviarSolicitud">Validar solicitud</button><button type="reset" class="boton boton-claro" id="btnLimpiarFormulario">Limpiar formulario</button></div>
+<div id="respuestaFormulario" class="respuesta-formulario" role="status" aria-live="polite" hidden></div>
+</form></section>
+<aside class="contacto-info"><img src="imagenes/portada.jpg" alt="Unidad de Grúas Express" loading="lazy"><h2>Información de contacto</h2><p><strong>Teléfono:</strong> 999 999 999</p><p><strong>Correo:</strong> contacto@gruasexpress.com</p><p><strong>Dirección:</strong> Av. Principal 123, Cusco</p><p class="nota-formulario">Datos referenciales para la exposición; reemplazarlos por los datos reales de la empresa.</p></aside></div></main>
+<footer class="pie"><p>&copy; 2026 Grúas Express. Todos los derechos reservados.</p></footer></body></html>
